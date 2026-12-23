@@ -53,6 +53,9 @@ INSERT INTO articles (titre, contenu, image, date_creation, categorie_id, auteur
 ('Le métier de développeur et ses principales missions', 'Le développeur crée des applications...', 'article-example.png', '2026-02-14 10:00:00', 1, 1),
 ('Design UI/UX : Les bases pour commencer', 'L’expérience utilisateur est primordiale...', 'article-example.png', '2026-02-15 14:30:00', 2, 1);
 
+SELECT * FROM articles;
+SELECT id, titre, date_creation, image, categorie_id FROM article;
+
 SELECT id, titre, date_creation
 FROM articles
 ORDER BY date_creation DESC
